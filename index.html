@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SkillGap AI | Discover Your Future</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#fff;color:#28213d}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 8%;background:#fff}
+.logo{font-size:24px;font-weight:bold;color:#7138d4}
+nav a{margin-left:20px;text-decoration:none;color:#45375c}
+.btn{background:#7138d4;color:white;padding:12px 22px;border-radius:25px;text-decoration:none;display:inline-block;border:none;cursor:pointer}
+.hero{background:#f4efff;padding:75px 8%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:30px}
+.hero-text{max-width:550px}
+.hero h1{font-size:48px;line-height:1.2;margin-bottom:20px}
+.hero h1 span{color:#7138d4}
+.hero p{font-size:17px;color:#655b78;line-height:1.7;margin-bottom:25px}
+.hero img{width:100%;max-width:400px;border-radius:20px}
+section{padding:65px 8%;text-align:center}
+h2{font-size:32px;margin-bottom:15px}
+.sub{color:#766b89;margin-bottom:35px}
+.cards{display:flex;flex-wrap:wrap;justify-content:center;gap:22px}
+.card{background:#faf8ff;padding:28px;border-radius:18px;width:260px;box-shadow:0 4px 15px #eee;text-align:left}
+.card .icon{font-size:35px;margin-bottom:15px}
+.card h3{color:#7138d4;margin-bottom:12px}
+.card p{color:#6b627a;line-height:1.6}
+.steps{background:#f8f5ff}
+.step{background:white;border-radius:15px;padding:22px;width:220px}
+.step b{display:block;font-size:30px;color:#7138d4;margin-bottom:12px}
+.demo{background:#fff;border:2px solid #e7dcff;border-radius:18px;padding:25px;max-width:500px;margin:auto;text-align:left}
+.demo input{width:100%;padding:12px;margin:10px 0;border:1px solid #ccc;border-radius:10px}
+#result{margin-top:15px;color:#6330ba;line-height:1.7}
+footer{background:#36205d;color:white;text-align:center;padding:30px}
+footer p{margin-top:10px;color:#ddd}
+@media(max-width:700px){
+nav{padding:18px 5%}
+nav .links{display:none}
+.hero{padding:50px 6%;text-align:center;justify-content:center}
+.hero h1{font-size:36px}
+section{padding:50px 6%}
+}
+</style>
+</head>
+<body>
+
+<nav>
+<div class="logo">💜 SkillGap AI</div>
+<div class="links">
+<a href="#features">Features</a>
+<a href="#how">How It Works</a>
+<a href="#demo">Demo</a>
+</div>
+<a href="#demo" class="btn">Get Started</a>
+</nav>
+
+<div class="hero">
+<div class="hero-text">
+<h1>Discover Your Skills.<br><span>Build Your Future.</span></h1>
+<p>Understand your skills, discover career opportunities,
+identify skill gaps, and follow a personalized learning path
+towards your dream career.</p>
+<a href="#demo" class="btn">Explore Your Career →</a>
+</div>
+<div>
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="Students learning together">
+</div>
+</div>
+
+<section id="features">
+<h2>What SkillGap AI Offers</h2>
+<p class="sub">Everything you need to take your next career step.</p>
+<div class="cards">
+<div class="card">
+<div class="icon">📊</div>
+<h3>Skill Gap Analysis</h3>
+<p>Identify your existing skills and understand the skills you need to improve for your target career.</p>
+</div>
+<div class="card">
+<div class="icon">🎯</div>
+<h3>Career Suggestions</h3>
+<p>Explore suitable career paths based on your skills, interests and goals.</p>
+</div>
+<div class="card">
+<div class="icon">📚</div>
+<h3>Learning Roadmap</h3>
+<p>Get a structured roadmap to guide your learning and skill development.</p>
+</div>
+</div>
+</section>
+
+<section class="steps" id="how">
+<h2>How It Works</h2>
+<p class="sub">Your journey towards career readiness in four simple steps.</p>
+<div class="cards">
+<div class="step"><b>01</b>Enter your skills</div>
+<div class="step"><b>02</b>Select your career goal</div>
+<div class="step"><b>03</b>Discover your skill gaps</div>
+<div class="step"><b>04</b>Follow your roadmap</div>
+</div>
+</section>
+
+<section id="demo">
+<h2>Explore a Sample Analysis</h2>
+<p class="sub">Try a sample career goal to see an illustrative result.</p>
+<div class="demo">
+<label for="career">Your target career:</label>
+<input id="career" placeholder="Example: Data Analyst">
+<button class="btn" onclick="showDemo()">View Sample</button>
+<div id="result"></div>
+</div>
+</section>
+
+<footer>
+<h2>SkillGap AI 💜</h2>
+<p>Helping students discover their skills and prepare for their future.</p>
+<p>Learn smarter. Grow stronger. Achieve your goals.</p>
+</footer>
+
+<script>
+function showDemo(){
+ const career=document.getElementById("career").value.trim();
+ const result=document.getElementById("result");
+ if(!career){
+   result.innerHTML="Please enter your target career to view the sample.";
+   return;
+ }
+ result.innerHTML="<b>Illustrative sample for "+career.replace(/[&<>"']/g,"")+" :</b><br>• Identify your current skills<br>• Explore skills required for this career<br>• Find skill gaps to improve<br>• Follow a step-by-step learning roadmap<br><br><i>This is a sample preview, not a real AI analysis yet.</i>";
+}
+</script>
+</body>
+</html>
